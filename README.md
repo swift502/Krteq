@@ -133,7 +133,7 @@ Some functionality can be overridden in a user keymap `config.h`:
 
 ### Adding custom OLED screens
 
-In QMK, user keymaps can completely override oled rendering via `oled_task_user()`. However, Krteq also exposes its custom screen system, where screen interaction is done via the `KRT_SCR` keycode. Hooking into this system is preferred as it ensures that other built-in system screen features continue to work properly.
+In QMK, user keymaps can completely override oled rendering via `oled_task_user()`. However, Krteq also exposes its custom screen system, where screen interaction is done via the `KRT_SCR` keycode. Hooking into this system is preferred, as it ensures that other built-in system screen features continue to work properly.
 
 Here's a minimal example of a custom screen definition in a user keymap:
 
@@ -162,7 +162,7 @@ Here's a table of fields and callbacks available for screens to implement:
 | ------------ | ----------- |
 | `.name`      | Display name string |
 | `.init`      | Runs once on keyboard start-up |
-| `.start`     | Runs every time the screen is activated |
+| `.start`     | Runs every time the screen is first shown |
 | `.update`    | Runs every OLED task cycle when screen is active |
 | `.key_event` | Key press event |
 
