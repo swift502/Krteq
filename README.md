@@ -162,7 +162,7 @@ Here's a table of fields and callbacks available for screens to implement:
 | ------------ | ----------- |
 | `.name`      | Display name string |
 | `.init`      | Runs once on keyboard start-up |
-| `.start`     | Runs every time the screen is first shown |
+| `.start`     | Runs every time the screen is entered |
 | `.update`    | Runs every OLED task cycle when screen is active |
 | `.key_event` | Key press event |
 
